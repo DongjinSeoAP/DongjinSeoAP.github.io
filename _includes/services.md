@@ -9,8 +9,13 @@
 <h4 style="margin:0 10px 0;">Journal Reviewers</h4>
 
 <ul style="margin:0 0 20px;">
+  <li><a href="https://www.ieee-ies.org/pubs/transactions-on-industrial-informatics"><autocolor>IEEE Transactions on Industrial Informatics</autocolor></a></li>
   <li><a href="https://www.degruyterbrill.com/journal/key/nanoph/html?srsltid=AfmBOor6XlYlmeKZ11tbc89yF4pqVBbw7fD-LIywSi7JttYPwP94NGvE"><autocolor>Nanophotonics</autocolor></a></li>
+</ul>
 
+<h4 style="margin:0 10px 0;">Panels</h4>
+<ul style="margin:0 0 20px;">
+  <li><autocolor>Panelist, AP/AI Roundtable Pt. 2: Mentoring, Learning, and Teaching in Today’s AI Landscape (Yale Applied Physics), Oct 9, 2026</autocolor></li>
 </ul>
 
 <h4 style="margin:0 10px 0;">Invited Talks</h4>
