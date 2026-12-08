@@ -15,7 +15,7 @@
 
 <h4 style="margin:0 10px 0;">Panels</h4>
 <ul style="margin:0 0 20px;">
-  <li><autocolor>Panelist, AP/AI Roundtable Pt. 2: Mentoring, Learning, and Teaching in Today’s AI Landscape (Yale Applied Physics), Oct 9, 2026</autocolor></li>
+  <li><autocolor>Panelist, AP/AI Roundtable Pt. 2: Mentoring, Learning, and Teaching in Today’s AI Landscape (Yale Applied Physics), October 9, 2026</autocolor></li>
 </ul>
 
 <h4 style="margin:0 10px 0;">Invited Talks</h4>
